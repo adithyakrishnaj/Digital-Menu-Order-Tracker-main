@@ -1,0 +1,48 @@
+{% extends "admin/base.html" %}
+{% load static %}
+
+{% block title %}
+MenuTracker Admin
+{% endblock %}
+
+{% block extrastyle %}
+{{ block.super }}
+
+<link rel="stylesheet" href="{% static 'admin/style.css' %}">
+
+{% endblock %}
+
+{% block branding %}
+
+<div class="topbar">
+
+    <div class="brand">
+        🍽 MenuTracker
+    </div>
+
+    <div class="nav-menu">
+
+        <a href="/admin/">
+            Dashboard
+        </a>
+
+        <a href="/admin/menu/menuitem/">
+            Menu Items
+        </a>
+
+        <a href="/admin/menu/order/">
+            Orders
+        </a>
+
+        <a href="/admin/menu/category/">
+            Categories
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}
+
+{% block nav-global %}
+{% endblock %}
